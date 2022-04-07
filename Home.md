@@ -1,8 +1,8 @@
 Read following properties using Spring Boot
 
+services.google             url         https://v1-google.com
 services.google             retries     3
 services.google             timeout     3000
-services.google             url         https://v1-google.com
 
 services.google.usages      web         WebSearch
 services.google.usages      image       ImageSearch
